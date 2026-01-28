@@ -1,0 +1,47 @@
+# Ignore everything
+*
+
+# Allow directories to be traversed
+!*/
+
+# Allow key documentation
+!README.md
+!LICENSE
+!.gitignore
+
+# Allow Jupyter Notebooks
+!*.ipynb
+
+# Explicitly ignore system files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ignore python environments
+.venv/
+venv/
+env/
+
+# Ignore data and output folders
+DATA/
+DATA_CLEAN/
+Datasets/
+archive/
+EuroSAT_MS/
+results/
+results_sat/
+generated_images/
+generated_images_sat/
+failure_cases/
+failure_cases_sat/
+retrain_data/
+retrain_data_sat/
+
+
+# Ignore trained models
+*.h5
+*.pth
+*.keras
+
+
