@@ -1,4 +1,4 @@
-#  AgenticGAN: Robustness via Generative Agents
+#  AgenticGAN: Model Robustness via Generative Agents
 
 An Agentic Framework for Synthesizing Realistic Failure Cases to Improve Model Robustness.
 
